@@ -1,4 +1,6 @@
 # nanoc
+We are building a compiler from scratch to get into the grasp of how compilers work , also can I build one? 
+This project give the answer for the question itself
 
 A tiny compiler written in JavaScript that turns Lisp-style function calls
 into C-style function calls.
