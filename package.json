@@ -1,0 +1,12 @@
+{
+  "name": "nanoc",
+  "version": "0.1.0",
+  "description": "A tiny Lisp-to-C-style compiler written in JavaScript.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["compiler", "lisp", "parser", "tokenizer", "ast"],
+  "license": "MIT"
+}
